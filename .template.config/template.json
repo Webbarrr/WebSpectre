@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Webbarrr",
+  "classifications": [
+    "Common",
+    "Console",
+    "CLI"
+  ],
+  "name": "WebSpectre CLI Boilerplate",
+  "identity": "WebSpectre.Cli.Template",
+  "shortName": "webcli",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "sourceName": "WebSpectre",
+  "preferNameDirectory": true,
+  "sources": [
+    {
+      "modifiers": [
+        {
+          "exclude": [
+            "**/.git/**",
+            "**/.gitattributes",
+            "**/bin/**",
+            "**/obj/**",
+            "**/packages/**",
+            "**/.vs/**",
+            "**/.vscode/**",
+            "**/.idea/**",
+            "**/_ReSharper.Caches/**",
+            "**/*.suo",
+            "**/*.user",
+            "**/.DS_Store",
+            "**/thumbs.db"
+          ]
+        }
+      ]
+    }
+  ]
+}

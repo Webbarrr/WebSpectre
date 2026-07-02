@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+
+  <Folder Name="/src/">
+    <Project Path="src/WebSpectre.Cli/WebSpectre.Cli.csproj" />
+  </Folder>
+
+  <Folder Name="/tests/">
+    <Project Path="tests/WebSpectre.Cli.Tests/WebSpectre.Cli.Tests.csproj" />
+  </Folder>
+</Solution>
